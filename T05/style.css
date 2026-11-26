@@ -1,0 +1,44 @@
+
+/* Damit Chrome, Safari und Edge den Daumen frei gestalten lassen */
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-bottom: 20px;
+}
+
+/* Chrome, Safari, Edge */
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -5px;
+  border-radius: 3px;          /* 50% macht daraus einen Kreis */
+  background: #440000;         /* Füllfarbe */
+  border: 3px solid #5d6373;      /* Rahmen */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 12px;
+  background: rgb(83, 110, 144);
+  border-radius: 3px;
+
+}
+
+label {
+ 
+  flex-direction: column;
+  gap: 6px;
+  font-size: 1.1rem;
+  font-weight: lighter;
+  color: #000000;
+  margin-bottom: 10px;
+
+}
+
+body {
+ font-family: Arial, Helvetica, sans-serif;
+}
